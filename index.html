@@ -2712,7 +2712,7 @@
       var row=document.createElement("div"); row.className="api-row";
       var mid=document.createElement("div");
       var nm=document.createElement("input"); nm.type="text"; nm.value=a.name; nm.setAttribute("aria-label","Connection name");
-      var ur=document.createElement("input"); ur.type="url"; ur.value=a.url; ur.placeholder="https://partner.example/api — leave blank until a real partner is named"; ur.style.marginTop="8px"; ur.setAttribute("aria-label","Endpoint address");
+      var ur=document.createElement("input"); ur.type="url"; ur.value=a.url; ur.placeholder="https://your-endpoint-address — leave blank until a real partner is named"; ur.style.marginTop="8px"; ur.setAttribute("aria-label","Endpoint address");
       var st=document.createElement("select"); st.style.marginTop="8px"; st.setAttribute("aria-label","Connection status");
       ["Not connected","Demo only","Connected"].forEach(function(s){ var o=document.createElement("option"); o.textContent=s; o.value=s; st.appendChild(o); }); st.value=a.status;
       var meta=document.createElement("p"); meta.textContent=a.type + (a.url ? " • "+a.url : " • No endpoint set");
