@@ -6,7 +6,7 @@ Created by OPS' Broker
 
 **Excalibur Line** — the app for OMNI-PRESENT SOLUTIONS, INC's overhead magnetic hover-rail line (Fort Valley, Georgia first): line information, memberships (Join / Black Card), and the public face of the Excalibur Line. Owner: Honorable Jay Ladon Dickey Sr. EL.
 
-Front domain: **excaliburline.token** (regular fallback: champlainflyer.com). Google Play package: `com.omnipresentsolutions.excaliburline`.
+Front domain: **emperorjayel-ops.github.io/excalibur-line-app** (regular fallback: champlainflyer.com). Google Play package: `com.omnipresentsolutions.excaliburline`.
 
 ## Tech in this folder
 
