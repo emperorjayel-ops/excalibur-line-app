@@ -3329,5 +3329,6 @@ if(window.MutationObserver){
 })();
 </script>
 
+<script>(function(){function fromHash(){var k=(location.hash||"").replace(/^#\/?/,"");if(!k)return;var btn=document.querySelector("[data-view=\""+k+"\"]");if(btn&&btn.getAttribute("data-view")!==k){}if(btn)btn.click();}document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-view]");if(b&&b.getAttribute("data-view")){try{history.replaceState(null,"","#/"+b.getAttribute("data-view"));}catch(x){}}});window.addEventListener("hashchange",fromHash);if(document.readyState!=="loading")fromHash();else document.addEventListener("DOMContentLoaded",fromHash);})();</script>
 </body>
 </html>
