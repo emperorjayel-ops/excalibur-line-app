@@ -157,7 +157,7 @@
   .app-tile.t-hii{color:var(--cyan);border-color:rgba(57,194,215,.5)}
   .app-tile.t-dom{color:#9cc4ff;border-color:rgba(59,139,255,.5)}
   .app-tile.t-eye{color:var(--gold);border-color:rgba(246,180,30,.35)}
-  .here-pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(246,180,30,.55);color:var(--gold2);background:rgba(246,180,30,.08)}
+  .here-pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(246,180,30,.55);color:var(--gold2);background:rgba(246,180,30,.08)}
   .apps-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
   @media(max-width:860px){.apps-grid{grid-template-columns:1fr}}
   .appcard{background:var(--panel);border:1px solid var(--line-soft);border-radius:var(--radius);padding:22px}
@@ -550,6 +550,25 @@
 .side-menu a.menu-ext:hover{color:#191104;background:var(--gold2)}
 </style>
 <link rel="canonical" href="https://champlainflyer.com/" />
+<style>
+/* =====================================================================
+   Excalibur Line (champlainflyer.com) — phone sizing fixes
+   (audit Dec 22, 2026)
+   HOW TO APPLY: add this whole block as a NEW <style> element at the very
+   end of <head> in index.html, AFTER all existing <style> blocks.
+   Sizing/spacing only. Desktop rendering is not touched.
+   ===================================================================== */
+
+/* Rating/share checkboxes measured 22x22 — below the 24px hard floor. */
+input[type="checkbox"],input[type="radio"]{min-width:24px;min-height:24px}
+
+@media (max-width:640px){
+  /* App bar measured 127px at 390px (brand row + nav row). Trim the
+     bar's padding — the only compaction that is pure spacing. The two
+     rows themselves are the app's layout; see FIX-NOTES.md. */
+  .appbar-in{padding:8px 12px}
+}
+</style>
 </head>
 <body>
 
