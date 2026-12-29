@@ -768,7 +768,7 @@ body.xl-locked{overflow:hidden}
           <span id="installBtnLabel">Excalibur download</span>
         </button>
         <p class="install-status" id="installStatus" role="status" aria-live="polite"></p>
-        <p class="install-note"><b>Before you tap, the straight answer:</b> a web page cannot install itself onto a phone, and this button cannot press your phone's Install confirmation for you — no page can; Android and iPhone keep that tap for the phone's owner. What this button does do: in Chrome, it fires the phone's own install prompt the moment Chrome offers one — you confirm once and the sword icon lands on your home screen. Everywhere else — inside the Muse app view and on iPhone, where no prompt exists — the same tap saves the Excalibur Line app icon itself to your Downloads, so the tap always puts something real on your phone.</p>
+        <p class="install-note"><b>Before you tap, the straight answer:</b> a web page cannot install itself onto a phone, and this button cannot press your phone's Install confirmation for you — no page can; Android and iPhone keep that tap for the phone's owner. What this button does do: in Chrome, it fires the phone's own install prompt the moment Chrome offers one — you confirm once and the sword icon lands on your home screen. Everywhere else — inside the Excalibur Line app view and on iPhone, where no prompt exists — the same tap saves the Excalibur Line app icon itself to your Downloads, so the tap always puts something real on your phone.</p>
       </div>
 
     <div class="cardbox" style="margin-bottom:14px">
@@ -935,7 +935,7 @@ body.xl-locked{overflow:hidden}
      iPhone reserve that for the person holding the phone. What this button
      does on every tap, with no steps and no instructions:
        1. If the browser has offered this page its install prompt — Chrome
-          offers it on its own schedule, and in-app views like the Muse app
+          offers it on its own schedule, and in-app views like the Excalibur Line app
           never offer it at all — the tap fires that prompt, the owner
           confirms once, and the icon lands on the home screen.
        2. If no prompt exists for this tap, the tap itself downloads the
@@ -1040,7 +1040,7 @@ body.xl-locked{overflow:hidden}
         ? "What this tap did: <b>saved the Excalibur Line app icon to your Downloads</b> — the real sword-in-the-stone artwork is on your phone now."
         : "The app icon is <b>already in your Downloads</b> from your last tap.";
       if(inAppView()){
-        setInstallStatus("<b>Straight answer:</b> this view — inside the Muse app — can show a page but cannot put any app on a home screen, and no web page anywhere can install itself or press the phone's Install button for you. " + savedLine + " The home-screen install only exists in Chrome: open this same link in Chrome and tap this same button there — when Chrome offers its prompt, this button fires it and you confirm once.");
+        setInstallStatus("<b>Straight answer:</b> this view — inside the Excalibur Line app — can show a page but cannot put any app on a home screen, and no web page anywhere can install itself or press the phone's Install button for you. " + savedLine + " The home-screen install only exists in Chrome: open this same link in Chrome and tap this same button there — when Chrome offers its prompt, this button fires it and you confirm once.");
       } else if(installPlatform() === "ios"){
         setInstallStatus("<b>Straight answer:</b> iPhone never gives a web page an install prompt, and no web page can install itself or press the phone's Add button for you — Apple leaves that to Safari's Share menu, which no page can open for you. " + savedLine);
       } else {
